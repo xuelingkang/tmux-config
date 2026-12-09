@@ -27,7 +27,8 @@ git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
 - Mouse support
 - Alt + hjkl pane navigation
 - vi-style copy mode
-- [TPM](https://github.com/tmux-plugins/tpm) plugin manager with sensible, copycat, yank, open, and nord theme
+- 24-bit truecolor passthrough, so Vim's `termguicolors` renders the same colours inside tmux
+- [TPM](https://github.com/tmux-plugins/tpm) plugin manager with sensible, pain-control, yank, open, and the nord theme
 
 ## Notes
 
